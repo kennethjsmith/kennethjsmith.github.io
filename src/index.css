@@ -173,7 +173,8 @@ h1, h2, h3 { line-height: 1.15; margin: 0; }
 	transition: transform .15s, border-color .15s;
 }
 .card--link:hover { transform: translateY(-3px); border-color: var(--accent); }
-.card__icon { width: 48px; height: 48px; border-radius: 10px; image-rendering: pixelated; }
+.card__icon { width: 48px; height: 48px; border-radius: 10px; }
+.card__icon[src$=".gif"] { image-rendering: pixelated; }
 .card h3 { font-size: 1.2rem; font-weight: 700; }
 .card p { margin: 0; color: var(--muted); font-size: .97rem; }
 .card__cta { margin-top: auto; color: var(--accent); font-weight: 600; }
